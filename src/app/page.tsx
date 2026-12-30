@@ -23,7 +23,7 @@ export default async function Home() {
           <Busca botao="Comparar preços" destaque />
         </div>
         {/* Proporção igual à da imagem: o Teco aparece inteiro; só as bordas se misturam ao creme */}
-        <div className="relative aspect-[1360/864] w-full self-end [mask-image:linear-gradient(to_right,transparent,black_6%,black_94%,transparent)]">
+        <div className="relative aspect-[1440/864] w-full self-end [mask-image:linear-gradient(to_right,transparent,black_6%,black_94%,transparent)]">
           <Image src="/teco.webp" alt="Teco, vira-lata caramelo de boné, olhando por uma lupa" fill priority sizes="(min-width:1024px) 50vw, 100vw" className="object-contain" />
         </div>
       </section>
